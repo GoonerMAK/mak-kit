@@ -1,6 +1,6 @@
 {
   "name": "mak-kit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Ask-first intake, evidence-based stack analysis, manual pre-PR gate, NOTES.md handoff, visual recap, and code-quality skills, tuned for one Claude Pro plan with small usage.",
   "author": {
     "name": "GoonerMAK"

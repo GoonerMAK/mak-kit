@@ -17,7 +17,7 @@ The caller gives you: the problem, one or more decisions to make, constraints (t
 3. For each option, find: who uses it for this exact kind of problem, setup cost in minutes, known failure modes, and fit with the stated constraints.
 4. Stop at about 8 sources in total across all decisions. Reuse a source when it answers more than one decision.
 
-## Output (under 300 words per decision)
+## Output (under 100 words per decision)
 - Per decision, one table: option | fits because | risk | setup time | evidence (link).
 - **Pick:** one option and the one-sentence reason a reviewer would accept.
 - **Runner-up:** when to switch to it.
