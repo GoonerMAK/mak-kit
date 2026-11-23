@@ -1,0 +1,14 @@
+{
+  "name": "mak-kit",
+  "owner": {
+    "name": "GoonerMAK"
+  },
+  "plugins": [
+    {
+      "name": "mak-kit",
+      "source": "./plugins/mak-kit",
+      "description": "Timed-test and daily workflow kit: intake, analysis, pre-pr, handoff, visual-recap, deslop, TypeScript and React best practices, analyst agent."
+    }
+  ],
+  "description": "Personal Claude Code workflow kit: ask-first intake, stack analysis, pre-PR gate, handoff, code-quality skills."
+}
