@@ -1,7 +1,7 @@
 {
   "name": "mak-kit",
-  "version": "1.0.1",
-  "description": "Ask-first intake, evidence-based stack analysis, manual pre-PR gate, NOTES.md handoff, visual recap, and code-quality skills, tuned for one Claude Pro plan with small usage.",
+  "version": "1.1.0",
+  "description": "Ask-first intake, evidence-based stack analysis, manual pre-PR gate, NOTES.md handoff, visual recap, and code-quality skills, tuned for one Claude Pro plan with small usage, plus working rules and the i-have-adhd reply style loaded at every session start.",
   "author": {
     "name": "GoonerMAK"
   },

@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cat \"${CLAUDE_PLUGIN_ROOT}/rules/working-rules.md\" \"${CLAUDE_PLUGIN_ROOT}/skills/i-have-adhd/SKILL.md\""
+          }
+        ]
+      }
+    ]
+  }
+}
