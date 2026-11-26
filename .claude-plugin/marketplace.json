@@ -7,7 +7,7 @@
     {
       "name": "mak-kit",
       "source": "./plugins/mak-kit",
-      "description": "Timed-test and daily workflow kit: intake, analysis, pre-pr, handoff, visual-recap, deslop, TypeScript and React best practices, analyst agent."
+      "description": "Timed-test and daily workflow kit: intake, analysis, pre-pr, handoff, visual-recap, deslop, TypeScript and React best practices, analyst agent, working rules loaded at session start, i-have-adhd reply style."
     }
   ],
   "description": "Personal Claude Code workflow kit: ask-first intake, stack analysis, pre-PR gate, handoff, code-quality skills."
