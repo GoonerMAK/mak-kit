@@ -36,7 +36,7 @@ These apply to every session in every repo, local or cloud. A repo's own CLAUDE.
 ## Issues
 - Product point of view, plain words, short. Routes and tables are fine; no code names, file paths or library names.
 - Shape: **Order:** line (after / alongside / before which issues), then **Problem**, **Expected**, **Done when** checklist.
-- Labels: one type (`feature`, `bug`, `enhancement`, `security`, `documentation`, `question`) plus `priority: P0` or `priority: P1`. Use the repo's milestones.
+- Labels: one type (`feature`, `bug`, `enhancement`, `security`, `documentation`, `question`) plus a priority: `P0`, `P1` or `P2` (no `priority:` prefix). Use the repo's milestones.
 
 ## Cloud sessions
 - Work on a branch named by the rules above. Never use `cloud/...` names.
